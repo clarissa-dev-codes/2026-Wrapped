@@ -1,5 +1,6 @@
 # Clarissa's 2026 Engineering Wrapped
-./og-image.png
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/bb51e438-67c9-401f-9ed6-61042ca5ecde" />
+
 
 An interactive, mobile-first year-in-review web application highlighting my 2026 software engineering milestones, open-source contributions, and technical projects—styled after Spotify Wrapped with a deep-space purple, midnight blue, and cyan aesthetic.
 
