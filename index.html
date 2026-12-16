@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+    <title>Clarissa's 2026 Engineering Wrapped</title>
+
+    <!-- LinkedIn / Open Graph Social Sharing Meta Tags -->
+    <meta property="og:title" content="Clarissa's 2026 Engineering Wrapped" />
+    <meta property="og:description" content="2026 was the year I stopped wondering whether I belonged in tech and started building proof that I do." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://github.io" />
+    <meta property="og:image" content="https://github.io" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter / X Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Clarissa's 2026 Engineering Wrapped" />
+    <meta name="twitter:description" content="2026 was the year I stopped wondering whether I belonged in tech and started building proof that I do." />
+    <meta name="twitter:image" content="https://github.io" />
+
+    <meta name="theme-color" content="#050816" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="ambient-glow"></div>
+  <div class="telemetry-grid"></div>
+
+  <header class="progress-header">
+    <div class="progress-bars" id="progress-bars"></div>
+    <div class="top-meta">
+      <span>SYS.WRAPPED // 2026</span>
+      <span id="slide-counter">01 / 09</span>
+    </div>
+  </header>
+
+  <main class="slides-wrapper" id="slides-wrapper">
+    <!-- Slide 0: Title Screen -->
+    <section class="slide active" data-index="0">
+      <div class="card hero-card">
+        <span class="hero-tag">&lt;ENGINEERING_WRAPPED /&gt;</span>
+        <h1 class="hero-title">Clarissa's 2026 Engineering Wrapped</h1>
+        <button class="start-btn" id="start-btn" type="button">Start 2026 Recap →</button>
+      </div>
+    </section>
+
+    <!-- Slide 1: January 2026 -->
+    <section class="slide" data-index="1">
+      <div class="card">
+        <div class="card-header">
+          <span class="month-badge"><span class="month-dot"></span>January 2026</span>
+          <span class="telemetry-index">01 // 07</span>
+        </div>
+        <div class="card-body">
+          <h2 class="moment-title">Published DevDucky</h2>
+          <p class="moment-desc">Published my first Visual Studio Code extension and learned how to distribute software through the Visual Studio Marketplace.</p>
+          <div class="metric-box">
+            <span class="metric-label">Milestone</span>
+            <div class="metric-value">First published extension</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2: March 2026 -->
+    <section class="slide" data-index="2">
+      <div class="card">
+        <div class="card-header">
+          <span class="month-badge"><span class="month-dot"></span>March 2026</span>
+          <span class="telemetry-index">02 // 07</span>
+        </div>
+        <div class="card-body">
+          <h2 class="moment-title">Coding Project Tracker</h2>
+          <p class="moment-desc">Built and published a project management extension for Visual Studio Code with Kanban boards and local persistence.</p>
+          <div class="metric-box">
+            <span class="metric-label">Milestone</span>
+            <div class="metric-value">Third published extension</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3: May 2026 -->
+    <section class="slide" data-index="3">
+      <div class="card">
+        <div class="card-header">
+          <span class="month-badge"><span class="month-dot"></span>May 2026</span>
+          <span class="telemetry-index">03 // 07</span>
+        </div>
+        <div class="card-body">
+          <h2 class="moment-title">Started Project L.U.N.A.</h2>
+          <p class="moment-desc">Began developing the Local User Network Assistant, a cross-platform desktop automation platform with modular AI integration.</p>
+          <div class="metric-box">
+            <span class="metric-label">Milestone</span>
+            <div class="metric-value">Largest software architecture project so far</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4: July 2026 -->
+    <section class="slide" data-index="4">
+      <div class="card">
+        <div class="card-header">
+          <span class="month-badge"><span class="month-dot"></span>July 2026</span>
+          <span class="telemetry-index">04 // 07</span>
+        </div>
+        <div class="card-body">
+          <h2 class="moment-title">Built Secret Shield</h2>
+          <p class="moment-desc">Developed a Rust-based secret scanner that combines regex detection, entropy analysis, and credential redaction.</p>
+          <div class="metric-box">
+            <span class="metric-label">Milestone</span>
+            <div class="metric-value">Phase 1 completed</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5: September 2026 -->
+    <section class="slide" data-index="5">
+      <div class="card">
+        <div class="card-header">
+          <span class="month-badge"><span class="month-dot"></span>September 2026</span>
+          <span class="telemetry-index">05 // 07</span>
+        </div>
+        <div class="card-body">
+          <h2 class="moment-title">Learned Cryptography Through Building</h2>
+          <p class="moment-desc">Built a historically accurate Enigma simulator and a multithreaded Turing-Welchman Bombe cryptanalysis engine in C++.</p>
+          <div class="metric-box">
+            <span class="metric-label">Milestone</span>
+            <div class="metric-value">3 Enigma variants supported</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 6: October 2026 (MLH) -->
+    <section class="slide" data-index="6">
+      <div class="card">
+        <div class="card-header">
+          <span class="month-badge"><span class="month-dot"></span>October 2026</span>
+          <span class="telemetry-index">06 // 07</span>
+        </div>
+        <div class="card-body">
+          <h2 class="moment-title">MLH and Continuous Learning</h2>
+          <p class="moment-desc">Participated in Global Open Source Week, Global Hack Week, Advent of Code, and continued progress through The Odin Project.</p>
+          <div class="metric-box">
+            <span class="metric-label">Milestone</span>
+            <div class="metric-value">5 Global Open Source Week challenges completed</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 7: October 2026 (Handshake) -->
+    <section class="slide" data-index="7">
+      <div class="card">
+        <div class="card-header">
+          <span class="month-badge"><span class="month-dot"></span>October 2026</span>
+          <span class="telemetry-index">07 // 07</span>
+        </div>
+        <div class="card-body">
+          <h2 class="moment-title">Handshake AI Fellowship</h2>
+          <p class="moment-desc">Accepted into the Handshake AI Fellowship and recognized for my software engineering background.</p>
+          <div class="metric-box">
+            <span class="metric-label">Milestone</span>
+            <div class="metric-value">Fellowship acceptance</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 8: Final Screen -->
+    <section class="slide" data-index="8">
+      <div class="card hero-card">
+        <span class="hero-tag">2026 // COMPLETE</span>
+        <p class="closing-quote">2026 was the year I stopped wondering whether I belonged in tech and started building proof that I do.</p>
+        <p class="closing-thanks">Thank you for being part of my journey.</p>
+        <div class="outro-actions">
+          <button class="action-btn btn-primary" id="share-btn" type="button">Copy Link for LinkedIn</button>
+          <button class="action-btn btn-secondary" id="replay-btn" type="button">↺ Replay</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="nav-footer">
+    <button class="nav-btn" id="prev-btn" type="button">← Prev</button>
+    <span class="swipe-hint">Swipe or tap</span>
+    <button class="nav-btn" id="next-btn" type="button">Next →</button>
+  </footer>
+
+  <div class="toast" id="toast">Link copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
