@@ -4,7 +4,7 @@
 
 An interactive, mobile-first year-in-review web application highlighting my 2026 software engineering milestones, open-source contributions, and technical projects—styled after Spotify Wrapped with a deep-space purple, midnight blue, and cyan aesthetic.
 
-🔗 **Live Demo:** [https://github.io](https://github.io)
+🔗 **Live Demo:** [https://github.io]([https://github.io](https://clarissa-dev-codes.github.io/2026-Wrapped/))
 
 ---
 
